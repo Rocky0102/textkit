@@ -1,0 +1,16 @@
+{
+  "name": "textkit",
+  "version": "2.0.1",
+  "description": "Dependency-free text toolkit: slugify, transliteration and locale-aware normalization.",
+  "keywords": ["text", "slug", "slugify", "transliterate", "normalize"],
+  "license": "MIT",
+  "author": "textkit contributors",
+  "main": "./textkit.js",
+  "types": "./textkit.d.ts",
+  "files": ["LICENSE", "README.md", "textkit.d.ts", "textkit.js"],
+  "scripts": {
+    "build": "node bin/build",
+    "test": "npm run build && node test/textkit.js"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
